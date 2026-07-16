@@ -39,12 +39,16 @@
 
         <div class="toolbar">
           <span id="task-count">0 tasks left</span>
-          <div class="filters" role="tablist" aria-label="Task filters">
+          <div class="filters">
             <button class="filter active" data-filter="all">All</button>
             <button class="filter" data-filter="active">Active</button>
             <button class="filter" data-filter="completed">Completed</button>
           </div>
         </div>
+        <!-- unordered list that will contain the to-do items, 
+         with an id of "todo-list" and a class of "todo-list". 
+         The aria-live attribute is set to "polite" 
+         to announce changes to the list to assistive technologies. -->
 
         <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
 
