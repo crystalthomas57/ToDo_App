@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+    <!-- meta data that goes into header tag -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive To-Do App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <!-- meta data that goes into header tag -->
+   
+  <body>
+    <!-- shell of application that contains the main content of the page -->
+    <main class="app-shell" style="background-color: #f3d2ec">
+      <section class="todo-card"
+        aria-label="To-do app"
+        style="background-color: #f0eded" section
+        <div class="header">
+          <div>
+            <p class="eyebrow">Productivity</p>
+            <h2>Interactive To-Do App</h2>
+          </div>
+          <h5 class="introduction">
+            Plan your day, finish your tasks, and keep momentum.
+          </h5>
+        </div>
+
+        <form id="todo-form" class="todo-form">
+          <input
+            id="todo-input"
+            type="text"
+            placeholder="What needs to be done?"
+            maxlength="80"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Add Task</button>
+        </form>
+
+        <div class="toolbar">
+          <span id="task-count">0 tasks left</span>
+          <div class="filters" role="tablist" aria-label="Task filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="active">Active</button>
+            <button class="filter" data-filter="completed">Completed</button>
+          </div>
+        </div>
+
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+        <button id="clear-completed" class="clear-btn" type="button">
+          Clear completed
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
